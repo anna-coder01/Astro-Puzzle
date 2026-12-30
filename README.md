@@ -18,11 +18,17 @@ Astro Puzzle is a space-themed jigsaw puzzle game featuring a collection of cosm
 
 ## License
 
-**Game Content & Code**  
-All original code, design, and original assets in this game are licensed under the [Creative Commons Attribution-NonCommercial 4.0 International License (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/).
+**Legal & License Notice**  
+This project is a modified version of "grrd's Puzzle".  
+Original code base: Copyright (c) 2012 Gerard Tyedmers (grrd@gmx.net).
 
-**Exception**  
-Some audio and video assets are used under separate third-party licenses and are excluded from this Creative Commons license.
+The original source code and all modified files in this project are governed by the [Mozilla Public License, v. 2.0](https://www.mozilla.org/MPL/2.0/).
+
+**Attribution Notice for Modifications**  
+Any redistribution, modification, or reuse of the unique source code, assets, and design changes introduced in this version by Anamika Sutradhar MUST retain this entire legal block and provide clear credit to the author.
+
+**Third-Party Assets Exception**  
+Certain integrated audio and video assets used in this project are governed by separate third-party licenses and are strictly excluded from the Mozilla Public License terms stated above.
 
 ## Play the Game
 
