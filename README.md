@@ -1,3 +1,9 @@
+
+
+https://github.com/user-attachments/assets/7c977a54-b1bc-4888-900b-977731d427b7
+
+> **Want to see everything?** This video only shows a quick preview. [Play Astro Puzzle on Game Jolt](https://gamejolt.com/games/astro-puzzle/1099104) to explore all the space puzzles, custom image options, and full features!
+
 # Astro-Puzzle
 
 Astro Puzzle is a space-themed jigsaw puzzle game featuring a collection of cosmic images waiting to be pieced together. Browse through a variety of space puzzles, choose an image you want to play, and arrange the scattered pieces to complete the picture. You can also browse your own images and turn any picture into a puzzle for a more personalized challenge.
@@ -29,7 +35,3 @@ Any redistribution, modification, or reuse of the unique source code, assets, an
 
 **Third-Party Assets Exception**  
 Certain integrated audio and video assets used in this project are governed by separate third-party licenses and are strictly excluded from the Mozilla Public License terms stated above.
-
-## Play the Game
-
-[Play Astro Puzzle on Game Jolt](https://gamejolt.com/games/astro-puzzle/1099104)
