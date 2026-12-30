@@ -33,6 +33,3 @@ Certain integrated audio and video assets used in this project are governed by s
 ## Play the Game
 
 [Play Astro Puzzle on Game Jolt](https://gamejolt.com/games/astro-puzzle/1099104)
-
----
-`#puzzle`
