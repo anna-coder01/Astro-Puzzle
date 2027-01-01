@@ -2,7 +2,7 @@
 
 https://github.com/user-attachments/assets/7c977a54-b1bc-4888-900b-977731d427b7
 
-> **Want to see everything?** This video only shows a quick preview. [Play Astro Puzzle on Game Jolt](https://gamejolt.com/games/astro-puzzle/1099104) to explore all the space puzzles, custom image option, and full features!
+> **Want to see everything?** This video only shows a quick preview. [Play Astro Puzzle on Game Jolt](https://gamejolt.net/?token=UNZJ44aXqH8n8PQUrbGX8DWWJSdKsR) to explore all the space puzzles, custom image option, and full features!
 
 # Astro-Puzzle
 
